@@ -17,7 +17,7 @@ def check_appointment():
         else:
             message = "🇳🇱 Yeni Hollanda vize randevusu açıldı! Hemen kontrol et 👉 " + URL
             requests.get(
-                f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
+                f"https://api.telegram.org/bot{8473648997:AAHySuCpTqeGaKMDGKmEOAbgI-9SpWR6EdY}/sendMessage",
                 params={"chat_id": CHAT_ID, "text": message},
             )
             print("Bildirim gönderildi!")
